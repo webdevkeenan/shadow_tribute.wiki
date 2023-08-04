@@ -26,11 +26,11 @@ I will create my own copy of the Odin Project's Landing Page Layout. The layout 
 
 ## v2.0 [Desktop/PC/Smart TV View]
 
-A Tribute Page To My Beloved Furry Companion. I decided to use gradient and a "steel blue" color because It gives the site a calm/serene tone while creating a modern looj. My dog passed away while I began learning to code. So I wanted to create a tribute for him. I added as much of his memorial that I could find a way to incorporate into the site.
+A tribute page to my beloved furry companion who passed away while I was learning to code. I decided to use gradient and a "steel blue" color because it gives the site a calm/serene tone while creating a modern look. I wanted to create a tribute for him and the best way to do that was to build a good experience for anyone that visits the site. I incorporated as much of his physical memorial that I could to the site. 
 
 ### Notes
 + The card is from the veterinary office.
-+ Corn Yellow Paw print Background are his actual paw prints.
++ The Corn Yellow Paw print Background are his actual paw prints.
 
 ![Screenshot 2023-08-04 at 07-14-22 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/e6c5e4ba-4bd6-40b5-9b55-91388bf833bc)
 
