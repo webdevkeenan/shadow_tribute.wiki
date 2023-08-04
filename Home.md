@@ -28,8 +28,7 @@ I decided to use gradient and a "steel blue" color because It gives the site a c
 + The card is from the veterinary office.
 + Corn Yellow Paw print Background are his actual paw prints.
 
-
-![Screenshot 2023-08-04 at 06-34-03 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/54274002-2de3-43ef-b91b-09541910937c)
+![Screenshot 2023-08-04 at 07-14-22 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/e6c5e4ba-4bd6-40b5-9b55-91388bf833bc)
 
 ### Image Credits:
 
