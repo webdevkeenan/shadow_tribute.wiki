@@ -30,6 +30,16 @@ I decided to use gradient and a "steel blue" color because It gives the site a c
 
 ![Screenshot 2023-08-04 at 07-14-22 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/e6c5e4ba-4bd6-40b5-9b55-91388bf833bc)
 
+## Mobile view
+
+![Screenshot 2023-08-04 at 07-21-40 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/3aa9a760-1109-465a-90d0-20f4d1d2416e)
+
+
+## Tablet View (With Sliding Navbar/Menu)
+
+![Screenshot 2023-08-04 at 07-21-17 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/3f647329-bb80-4695-8464-edb030a6832b)
+
+
 ### Image Credits:
 
 + [AbsolutVision](https://unsplash.com/photos/82TpEld0_e4)
