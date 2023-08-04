@@ -4,10 +4,10 @@
 
 I will create my own copy of the Odin Project's Landing Page Layout. The layout is very simple so I will use this as an opportunity to demonstrate that I can not only improve the look of the layout but make it responsive for mobile devices.
 
-+ Project Written Mobile First.
-+ Demonstrates focus on writing human readable code. 
-+ Maintain low specificity.
-+ Responsive Web Design.
++ Project Written Mobile First
++ Demonstrates focus on writing human readable code
++ Maintain low specificity
++ Responsive Web Design
 + Accessibility
 + Royalty Free Image Use
 
