@@ -24,9 +24,9 @@ I will create my own copy of the Odin Project's Landing Page Layout. The layout 
 ![257669104-e51a7801-d852-45e9-bc4f-1999fc90ab90](https://github.com/webdevkeenan/landing_page/assets/42125735/fa1d6a2c-ba6f-48b9-8543-558de1e8b8b0)
 
 
-## v2.0 [A Tribute Page To My Beloved Furry Companion]
+## v2.0 [Desktop/PC/Smart TV View]
 
-I decided to use gradient and a "steel blue" color because It gives the site a calm/serene tone while creating a modern looj. My dog passed away while I began learning to code. So I wanted to create a tribute for him. I added as much of his memorial that I could find a way to incorporate into the site.
+A Tribute Page To My Beloved Furry Companion. I decided to use gradient and a "steel blue" color because It gives the site a calm/serene tone while creating a modern looj. My dog passed away while I began learning to code. So I wanted to create a tribute for him. I added as much of his memorial that I could find a way to incorporate into the site.
 
 ### Notes
 + The card is from the veterinary office.
