@@ -31,6 +31,7 @@ A tribute page to my beloved furry companion who passed away while I was learnin
 ### Notes
 + The card is from the veterinary office.
 + The Corn Yellow Paw print Background are his actual paw prints.
++ I added interactivity to every link/button/image. Visited Links are left highlighted.
 
 ![Screenshot 2023-08-04 at 07-14-22 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/e6c5e4ba-4bd6-40b5-9b55-91388bf833bc)
 
