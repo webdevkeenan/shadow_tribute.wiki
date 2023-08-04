@@ -4,7 +4,7 @@
 
 https://webdevkeenan.github.io/landing_page/
 
-## v1.0 Odin Project
+## v1.0 Odin Project Layout
 
 I will create my own copy of the Odin Project's Landing Page Layout. The layout is very simple so I will use this as an opportunity to demonstrate that I can not only improve the look of the layout but make it responsive for mobile devices.
 
