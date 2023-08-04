@@ -36,12 +36,12 @@ A Tribute Page To My Beloved Furry Companion. I decided to use gradient and a "s
 
 ## Mobile view
 
-![Screenshot 2023-08-04 at 07-21-40 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/3aa9a760-1109-465a-90d0-20f4d1d2416e)
+![Screenshot 2023-08-04 at 07-31-00 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/bf95fa2f-eaf2-4b70-87c6-cb77f5c804c1)
 
 
 ## Tablet View (With Sliding Navbar/Menu)
 
-![Screenshot 2023-08-04 at 07-21-17 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/3f647329-bb80-4695-8464-edb030a6832b)
+![Screenshot 2023-08-04 at 07-30-43 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/5d71aea0-cc07-4bd0-b4b9-e2b8d0f61a91)
 
 
 ### Image Credits:
