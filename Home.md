@@ -5,7 +5,7 @@
 I will create my own copy of the Odin Project's Landing Page Layout. The layout is very simple so I will use this as an opportunity to demonstrate that I can not only improve the look of the layout but make it responsive for mobile devices.
 
 + Project Written Mobile First.
-+ Demonstrates focus on readable code. 
++ Demonstrates focus on writing human readable code. 
 + Maintain low specificity.
 + Responsive Web Design.
 + Accessibility
@@ -21,7 +21,7 @@ I will create my own copy of the Odin Project's Landing Page Layout. The layout 
 
 ## v2.0 [A Tribute Page To My Beloved Furry Companion]
 
-I decided to use gradient and a "steel blue" because It gives the site a calm/serene tone. My dog passed away while I began learning to code. So I wanted to create a tribute for him. I added as much of his memorial that I could find a way to incorporate into the site.
+I decided to use gradient and a "steel blue" color because It gives the site a calm/serene tone while creating a modern looj. My dog passed away while I began learning to code. So I wanted to create a tribute for him. I added as much of his memorial that I could find a way to incorporate into the site.
 
 ### Notes
 + The card is from the veterinary office.
