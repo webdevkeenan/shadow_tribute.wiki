@@ -4,7 +4,7 @@
 
 https://webdevkeenan.github.io/landing_page/
 
-## v1.0 Odin Project Layout
+## v1.0 [Odin Project Layout]
 
 I will create my own copy of the Odin Project's Landing Page Layout. The layout is very simple so I will use this as an opportunity to demonstrate that I can not only improve the look of the layout but make it responsive for mobile devices.
 
@@ -44,7 +44,7 @@ A tribute page to my beloved furry companion who passed away while I was learnin
 ![Screenshot 2023-08-04 at 07-45-21 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/fac25481-5c17-49e2-a641-176223da170b)
 
 
-### Image Credits:
+# Image Credits:
 
 + [AbsolutVision](https://unsplash.com/photos/82TpEld0_e4)
 + [Coffeefy Workafe](https://unsplash.com/photos/uh0zvg5VjlA)
