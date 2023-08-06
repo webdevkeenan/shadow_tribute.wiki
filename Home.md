@@ -25,11 +25,12 @@ I will create my own copy of the Odin Project's Landing Page Layout. The layout 
 
 ## v1.0 [My Version]
 
-![Screenshot 2023-08-06 at 12-11-43 Landing Page](https://github.com/webdevkeenan/landing_page/assets/42125735/257f4ff9-4f7b-451d-bd44-5eb5928aeb51)
+![01](https://github.com/webdevkeenan/landing_page/assets/42125735/13a3f45c-d9f4-4361-8aa3-5d4fdaba5d2e)
 
 #### v1.1
 
-![257669104-e51a7801-d852-45e9-bc4f-1999fc90ab90](https://github.com/webdevkeenan/landing_page/assets/42125735/fa1d6a2c-ba6f-48b9-8543-558de1e8b8b0)
+![Screenshot 2023-08-06 at 12-11-43 Landing Page](https://github.com/webdevkeenan/landing_page/assets/42125735/257f4ff9-4f7b-451d-bd44-5eb5928aeb51)
+
 
 
 ## v2.0 [PC/Smart TV View]
