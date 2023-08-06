@@ -17,6 +17,7 @@ I will create my own copy of the Odin Project's Landing Page Layout. The layout 
 + Responsive Web Design
 + Accessibility
 + Royalty Free Image Use
++ Color Picker (To Find Correct Colors From Layout Image)
 
 ![01](https://github.com/webdevkeenan/landing_page/assets/42125735/085e2c7a-e3be-4279-b16d-d78ab7cc716a)
 
