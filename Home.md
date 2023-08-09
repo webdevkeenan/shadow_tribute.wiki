@@ -1,13 +1,6 @@
 # Welcome to the landing_page wiki!
 
-## Live Preview:
-
-https://webdevkeenan.github.io/landing_page/
-
-### Youtube Video Demo: 
-https://youtu.be/U_tMbUFzRac
-
-## [Odin Project Layout]
+## Objective
 
 I will create my own copy of the Odin Project's Landing Page Layout. The layout is very simple so I will use this as an opportunity to demonstrate that I can not only improve the look of the layout but make it responsive for mobile devices.
 
@@ -17,6 +10,16 @@ I will create my own copy of the Odin Project's Landing Page Layout. The layout 
 + Responsive Web Design
 + Accessibility
 + Royalty Free Image Use
+
+
+## Live Preview:
+
+https://webdevkeenan.github.io/landing_page/
+
+### Youtube Video Demo: 
+https://youtu.be/U_tMbUFzRac
+
+## [Odin Project Layout]
 
 
 ![01](https://github.com/webdevkeenan/landing_page/assets/42125735/085e2c7a-e3be-4279-b16d-d78ab7cc716a)
