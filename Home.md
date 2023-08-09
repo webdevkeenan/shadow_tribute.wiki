@@ -45,17 +45,16 @@ A tribute page to my beloved furry companion who passed away while I was learnin
 + The Corn Yellow Paw print Background are his actual paw prints.
 + I added interactivity and transitions to every link/button/image. Visited Links are left highlighted.
 
-![Screenshot 2023-08-06 at 12-20-37 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/cd775379-7670-465e-8ac6-21eabd3bbc04)
+![Screenshot 2023-08-09 at 10-31-01 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/5f930e7b-a00c-4f78-9127-d48dc766d70d)
 
 
 ### [Mobile view]
+![Screenshot 2023-08-09 at 10-31-31 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/0e85adbf-b880-419d-a0fa-59a47a775f32)
 
-![Screenshot 2023-08-06 at 11-21-58 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/ef2bf2d5-58f2-4fe7-9c10-143a65ec3b30)
 
 
 ### [Tablet View] (With Sliding Navbar/Menu)
-
-![Screenshot 2023-08-06 at 11-19-21 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/0993d4e8-0505-4504-b2e0-e3abe11bfde8)
+![Uploading Screenshot 2023-08-09 at 10-31-01 Shadow Tribute.png…]()
 
 
 # Image Credits:
