@@ -44,6 +44,7 @@ A tribute page to my beloved furry companion who passed away while I was learnin
 + The card is from the veterinary office.
 + The Corn Yellow Paw print Background are his actual paw prints.
 + I added interactivity and transitions to every link/button/image. Visited Links are left highlighted.
++ I promised my dog that I would become a software engineer. I am going make that promise a reality!
 
 ![Screenshot 2023-08-09 at 10-31-01 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/5f930e7b-a00c-4f78-9127-d48dc766d70d)
 
