@@ -49,8 +49,7 @@ A tribute page to my beloved furry companion who passed away while I was learnin
 
 
 ### [Mobile view]
-![Screenshot 2023-08-09 at 10-31-31 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/0e85adbf-b880-419d-a0fa-59a47a775f32)
-
+![Screenshot 2023-08-10 at 21-20-49 Shadow Tribute](https://github.com/webdevkeenan/landing_page/assets/42125735/a158973e-33b6-4054-a565-014e16499b6b)
 
 
 ### [Tablet View] (With Sliding Navbar/Menu)
