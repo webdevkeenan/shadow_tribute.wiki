@@ -38,7 +38,7 @@ https://youtu.be/U_tMbUFzRac
 
 ## v2.0 [PC/Smart TV View]
 
-A tribute page to my beloved furry companion who passed away while I was learning to code. I decided to use gradient and a "steel blue" color because it gives the site a calm/serene tone while creating a modern look. I wanted to create a tribute for him and the best way to do that was to build a good experience for anyone that visits the site. I incorporated as much of his physical memorial that I could to the site. 
+A tribute page to my beloved furry companion who passed away while I was learning to code. I decided to use gradient and a "steel blue" color because it gives the site a calm/serene tone while creating a modern look. I used flexbox to create this layout. The flex-wrap property was used to make the snacks images responsive. I wanted to create a tribute for him and the best way to do that was to build a good experience for anyone that visits the site. I incorporated as much of his physical memorial that I could to the site. 
 
 ### Notes
 + The card is from the veterinary office.
